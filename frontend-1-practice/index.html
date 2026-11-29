@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Выбор даты и времени — Барбершоп «Север»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#top">
+        <span class="brand__mark">С</span>
+        <span class="brand__words">
+          <span class="brand__name">Север</span>
+          <span class="brand__place">барбершоп на Невском</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a class="nav__link" href="#services">Услуги</a>
+        <a class="nav__link" href="#masters">Мастера</a>
+        <a class="nav__link" href="#reviews">Отзывы</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__side">
+        <a class="header__phone" href="tel:+78125551907">+7 (812) 555-19-07</a>
+        <a class="button button--primary" href="#booking">Записаться</a>
+      </div>
+    </header>
+
+    <main class="page" id="top">
+      <div class="stepbar">
+        <a class="stepbar__back" href="#top">← Назад</a>
+        <ol class="steps">
+          <li class="steps__item steps__item--done">
+            <span class="steps__num">✓</span>
+            <span class="steps__label">Мастер</span>
+          </li>
+          <li class="steps__line steps__line--done" aria-hidden="true"></li>
+          <li class="steps__item steps__item--done">
+            <span class="steps__num">✓</span>
+            <span class="steps__label">Услуга</span>
+          </li>
+          <li class="steps__line steps__line--done" aria-hidden="true"></li>
+          <li class="steps__item steps__item--current" aria-current="step">
+            <span class="steps__num">3</span>
+            <span class="steps__label">Дата</span>
+          </li>
+          <li class="steps__line" aria-hidden="true"></li>
+          <li class="steps__item">
+            <span class="steps__num">4</span>
+            <span class="steps__label">Контакты</span>
+          </li>
+          <li class="steps__line" aria-hidden="true"></li>
+          <li class="steps__item">
+            <span class="steps__num">5</span>
+            <span class="steps__label">Готово</span>
+          </li>
+        </ol>
+        <p class="stepbar__count">Шаг 3 из 5</p>
+      </div>
+
+      <section class="booking" id="booking" aria-labelledby="booking-title">
+        <h1 class="booking__title" id="booking-title">Выберите дату и время</h1>
+        <p class="booking__lead">
+          Показаны окна Артёма Волкова. Занятые времена перечёркнуты, выбранное — 14:00.
+        </p>
+
+        <div class="booking__columns">
+          <section class="calendar" aria-label="Декабрь 2026">
+            <div class="calendar__head">
+              <h2 class="calendar__month">Декабрь 2026</h2>
+              <p class="calendar__today">сегодня 29 ноября</p>
+            </div>
+            <div class="calendar__week" aria-hidden="true">
+              <span>Пн</span>
+              <span>Вт</span>
+              <span>Ср</span>
+              <span>Чт</span>
+              <span>Пт</span>
+              <span>Сб</span>
+              <span>Вс</span>
+            </div>
+            <div class="calendar__days">
+              <span class="day day--empty"></span>
+              <button class="day" type="button">1</button>
+              <button class="day" type="button">2</button>
+              <button class="day day--picked" type="button" aria-pressed="true">3</button>
+              <button class="day" type="button">4</button>
+              <button class="day" type="button">5</button>
+              <button class="day day--full" type="button">
+                6
+                <span class="day__dot"></span>
+              </button>
+              <button class="day" type="button">7</button>
+              <button class="day" type="button">8</button>
+              <button class="day" type="button">9</button>
+              <button class="day" type="button">10</button>
+              <button class="day" type="button">11</button>
+              <button class="day" type="button">12</button>
+              <button class="day day--full" type="button">
+                13
+                <span class="day__dot"></span>
+              </button>
+              <button class="day" type="button">14</button>
+              <button class="day" type="button">15</button>
+              <button class="day" type="button">16</button>
+              <button class="day" type="button">17</button>
+              <button class="day" type="button">18</button>
+              <button class="day" type="button">19</button>
+              <button class="day day--full" type="button">
+                20
+                <span class="day__dot"></span>
+              </button>
+              <button class="day" type="button">21</button>
+              <button class="day" type="button">22</button>
+              <button class="day" type="button">23</button>
+              <button class="day" type="button">24</button>
+              <button class="day day--full" type="button">
+                25
+                <span class="day__dot"></span>
+              </button>
+              <button class="day" type="button">26</button>
+              <button class="day day--full" type="button">
+                27
+                <span class="day__dot"></span>
+              </button>
+              <button class="day" type="button">28</button>
+              <button class="day" type="button">29</button>
+              <button class="day" type="button">30</button>
+              <button class="day" type="button">31</button>
+            </div>
+            <p class="calendar__note">
+              Красная точка — день без свободных окон. Нажмите на 6 декабря, чтобы увидеть это состояние.
+            </p>
+          </section>
+
+          <section class="slots" aria-label="Свободное время">
+            <h2 class="slots__date">3 декабря, четверг</h2>
+            <p class="slots__caption">Свободное время Артёма Волкова</p>
+            <div class="slots__grid">
+              <button class="slot slot--busy" type="button" disabled>
+                <span class="slot__time">10:00</span>
+                <span class="slot__state">занято</span>
+              </button>
+              <button class="slot slot--free" type="button">
+                <span class="slot__time">11:30</span>
+                <span class="slot__state">свободно</span>
+              </button>
+              <button class="slot slot--free" type="button">
+                <span class="slot__time">13:00</span>
+                <span class="slot__state">свободно</span>
+              </button>
+              <button class="slot slot--picked" type="button" aria-pressed="true">
+                <span class="slot__time">14:00</span>
+                <span class="slot__state">выбрано</span>
+              </button>
+              <button class="slot slot--busy" type="button" disabled>
+                <span class="slot__time">15:30</span>
+                <span class="slot__state">занято</span>
+              </button>
+              <button class="slot slot--free" type="button">
+                <span class="slot__time">17:00</span>
+                <span class="slot__state">свободно</span>
+              </button>
+              <button class="slot slot--free" type="button">
+                <span class="slot__time">18:30</span>
+                <span class="slot__state">свободно</span>
+              </button>
+              <button class="slot slot--busy" type="button" disabled>
+                <span class="slot__time">20:00</span>
+                <span class="slot__state">занято</span>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <div class="booking__bar">
+          <p class="booking__summary">
+            <time datetime="2026-12-03T14:00">3 декабря, 14:00</time>
+            · 45 минут
+          </p>
+          <a class="button button--primary" href="#contacts">Далее</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="footer__columns">
+        <div class="footer__brand">
+          <p class="footer__name">Север</p>
+          <p class="footer__text">
+            Мужские стрижки и бороды<br />
+            без звонка и без ожидания у двери.
+          </p>
+        </div>
+        <nav class="footer__nav" aria-label="Навигация">
+          <p class="footer__label">Навигация</p>
+          <a class="footer__link" id="services" href="#services">Услуги</a>
+          <a class="footer__link" id="masters" href="#masters">Мастера</a>
+          <a class="footer__link" id="reviews" href="#reviews">Отзывы</a>
+          <a class="footer__link" href="#booking">Запись</a>
+        </nav>
+        <div class="footer__info">
+          <p class="footer__label">Контакты</p>
+          <p class="footer__text footer__text--bright">Невский проспект, 48</p>
+          <p class="footer__text">метро «Маяковская», 4 минуты</p>
+          <p class="footer__text">Ежедневно 10:00–22:00</p>
+          <p class="footer__text footer__text--bright">+7 (812) 555-19-07</p>
+        </div>
+      </div>
+      <p class="footer__copy">
+        © 2026 Барбершоп «Север». Запись подтверждается сразу после кнопки на сайте.
+      </p>
+    </footer>
+  </body>
+</html>
