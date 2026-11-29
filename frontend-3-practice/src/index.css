@@ -1,0 +1,8 @@
+* {
+  box-sizing: border-box;
+}
+
+.steps__group {
+  display: flex;
+  align-items: center;
+}
